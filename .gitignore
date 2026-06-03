@@ -1,0 +1,15 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Vector store
+vector_store/
+
+# Uploaded files
+uploaded_docs/
+
+# IDE
+.vscode/
+.idea/
